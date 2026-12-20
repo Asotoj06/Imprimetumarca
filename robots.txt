@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /orden-confirmada.html
+
+Sitemap: https://imprimetumarca.com/sitemap.xml

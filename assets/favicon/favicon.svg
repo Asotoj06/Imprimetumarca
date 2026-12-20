@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="imprimetumarca isotipo CMYK">
+  <title>imprimetumarca</title>
+  <!-- Dynamic 4-blade CMYK pinwheel (rehilete dinámico) -->
+  <!-- Cyan blade (top-left to center) -->
+  <path d="M32 32 L14 6 L32 6 Z" fill="#00AEEF"/>
+  <path d="M32 32 L6 24 L14 6 Z" fill="#0092C9"/>
+  <!-- Magenta blade (top-right to center) -->
+  <path d="M32 32 L58 14 L58 32 Z" fill="#EC008C"/>
+  <path d="M32 32 L40 6 L58 14 Z" fill="#C80076"/>
+  <!-- Yellow blade (bottom-right to center) -->
+  <path d="M32 32 L50 58 L32 58 Z" fill="#FFF200"/>
+  <path d="M32 32 L58 40 L50 58 Z" fill="#E6D800"/>
+  <!-- Key Black blade (bottom-left to center) -->
+  <path d="M32 32 L6 50 L6 32 Z" fill="#111111"/>
+  <path d="M32 32 L24 58 L6 50 Z" fill="#2A2A2A"/>
+  <!-- Center precision dot -->
+  <circle cx="32" cy="32" r="5" fill="#FFFFFF"/>
+  <circle cx="32" cy="32" r="2.2" fill="#111111"/>
+</svg>
