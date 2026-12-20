@@ -1,0 +1,8 @@
+Contexto/
+functions/
+wrangler.jsonc
+.gitignore
+.assetsignore
+.git/
+.DS_Store
+Thumbs.db
