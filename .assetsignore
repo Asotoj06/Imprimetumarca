@@ -3,6 +3,7 @@ functions/
 wrangler.jsonc
 .gitignore
 .assetsignore
+README.md
 .git/
 .DS_Store
 Thumbs.db
