@@ -1,27 +1,33 @@
 <!DOCTYPE html>
 <html lang="es-MX">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#FFFFFF">
   <title>imprimetumarca — Lonas, Tarjetas y Stickers con Precio al Instante</title>
-  <meta name="description" content="Cotiza al instante e imprime lonas publicitarias, tarjetas de presentación, stickers, volantes y vinil adherible. Aprueba tu archivo antes de las 2:00 PM y hoy mismo entra a prensa.">
+  <meta name="description"
+    content="Cotiza al instante e imprime lonas publicitarias, tarjetas de presentación, stickers, volantes y vinil adherible. Aprueba tu archivo antes de las 2:00 PM y hoy mismo entra a prensa.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="imprimetumarca">
   <meta property="og:locale" content="es_MX">
   <meta property="og:title" content="Lonas y tarjetas listas en 24 horas — imprimetumarca">
-  <meta property="og:description" content="Cotización instantánea sin esperar respuesta por chat. Sube tu archivo o agrega diseño básico y recibe en Culiacán o todo México.">
+  <meta property="og:description"
+    content="Cotización instantánea sin esperar respuesta por chat. Sube tu archivo o agrega diseño básico y recibe en Culiacán o todo México.">
   <meta property="og:image" content="assets/img/hero-imprenta.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="750">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lonas y tarjetas listas en 24 horas — imprimetumarca">
-  <meta name="twitter:description" content="Calcula tu presupuesto al momento en lonas, tarjetas, stickers, volantes y vinil adherible.">
+  <meta name="twitter:description"
+    content="Calcula tu presupuesto al momento en lonas, tarjetas, stickers, volantes y vinil adherible.">
   <meta name="twitter:image" content="assets/img/hero-imprenta.jpg">
   <link rel="icon" type="image/png" href="assets/favicon/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json">
   {
@@ -40,12 +46,14 @@
   }
   </script>
 </head>
+
 <body data-base="./">
   <div class="page-stage">
     <div class="announce-bar">
       <div class="announce-bar__inner">
         <div class="announce-bar__urgency">
-          Aprueba tu archivo antes de las <strong>2:00 PM</strong> y hoy mismo entra a prensa. Entregas en Culiacán y envíos a todo México.
+          Aprueba tu archivo antes de las <strong>3:00 PM</strong> y hoy mismo entra a prensa. Entregas en Culiacán y
+          envíos a todo México.
         </div>
         <div class="announce-bar__demo">Pagos Stripe próximamente</div>
       </div>
@@ -55,7 +63,10 @@
       <div class="header-main">
         <div style="display:flex;align-items:center;gap:10px;">
           <button type="button" class="mobile-menu-btn" id="mobile-menu-open" aria-label="Abrir menú">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
           </button>
           <a href="index.html" class="brand-link" aria-label="imprimetumarca inicio">
             <img src="assets/img/logo-imprimetumarca-web.png" alt="imprimetumarca">
@@ -64,8 +75,13 @@
 
         <form class="header-search" role="search">
           <div class="header-search__box">
-            <svg class="header-search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-            <input id="header-search-input" class="header-search__input" type="search" autocomplete="off" placeholder="Buscar lona 2×1, tarjetas mate, stickers...">
+            <svg class="header-search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <path d="M21 21l-4.35-4.35" />
+            </svg>
+            <input id="header-search-input" class="header-search__input" type="search" autocomplete="off"
+              placeholder="Buscar lona 2×1, tarjetas mate, stickers...">
             <button type="submit" class="header-search__btn">Buscar</button>
           </div>
           <div id="header-search-results" class="search-results" aria-live="polite"></div>
@@ -75,7 +91,12 @@
           <a href="#como-funciona" class="header-link">Cómo funciona</a>
           <a href="#agencias" class="header-link" data-open-maquila>Agencias</a>
           <button type="button" class="cart-btn" data-open-cart aria-label="Abrir carrito">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+            </svg>
             <span class="cart-btn__label">Carrito</span>
             <span class="cart-badge" data-cart-count>0</span>
           </button>
@@ -104,29 +125,41 @@
                 Lonas y tarjetas listas en <span>24 horas</span>, sin cotizar por chat.
               </h1>
               <p class="hero__subtitle">
-                Elige medida, material y acabado para ver tu precio real al instante. Revisamos resolución, márgenes y rebase antes de mandar a prensa.
+                Elige medida, material y acabado para ver tu precio real al instante. Revisamos resolución, márgenes y
+                rebase antes de mandar a prensa.
               </p>
               <div class="hero__ctas">
                 <a href="#cotizador" class="btn btn--primary btn--lg btn--arrow">
                   Cotizar ahora
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" />
+                    <path d="M13 6l6 6-6 6" />
+                  </svg>
                 </a>
                 <a href="#mas-vendidos" class="btn btn--outline btn--lg">Ver precios base</a>
               </div>
               <div class="hero__facts">
                 <span>
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6L9 17l-5-5" />
+                  </svg>
                   Preprensa básica incluida
                 </span>
                 <span>
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6L9 17l-5-5" />
+                  </svg>
                   Archivo propio o diseño (+$250)
                 </span>
               </div>
             </div>
 
             <div class="hero__frame">
-              <img src="assets/img/hero-imprenta.jpg" alt="Muestras reales de impresión digital CMYK: tarjetas couché, lona con ojillos, volantes y stickers troquelados">
+              <img src="assets/img/hero-imprenta.jpg"
+                alt="Muestras reales de impresión digital CMYK: tarjetas couché, lona con ojillos, volantes y stickers troquelados">
             </div>
           </div>
         </div>
@@ -138,32 +171,38 @@
           <div class="cat-strip-wrap">
             <div class="cat-strip" data-rubber-scroll>
               <a href="productos/tarjetas-presentacion.html" class="cat-tile">
-                <div class="cat-tile__img"><img src="assets/img/prod-tarjetas.jpg" alt="Tarjetas de presentación couché 300g" loading="lazy"></div>
+                <div class="cat-tile__img"><img src="assets/img/prod-tarjetas.jpg"
+                    alt="Tarjetas de presentación couché 300g" loading="lazy"></div>
                 <span class="cat-tile__name">Tarjetas</span>
                 <span class="cat-tile__price">Desde $360</span>
               </a>
               <a href="productos/lonas-publicitarias.html" class="cat-tile">
-                <div class="cat-tile__img"><img src="assets/img/prod-lonas.jpg" alt="Lonas publicitarias con ojillos" loading="lazy"></div>
+                <div class="cat-tile__img"><img src="assets/img/prod-lonas.jpg" alt="Lonas publicitarias con ojillos"
+                    loading="lazy"></div>
                 <span class="cat-tile__name">Lonas</span>
                 <span class="cat-tile__price">Desde $190</span>
               </a>
               <a href="productos/stickers-etiquetas.html" class="cat-tile">
-                <div class="cat-tile__img"><img src="assets/img/prod-stickers.jpg" alt="Stickers troquelados en vinil" loading="lazy"></div>
+                <div class="cat-tile__img"><img src="assets/img/prod-stickers.jpg" alt="Stickers troquelados en vinil"
+                    loading="lazy"></div>
                 <span class="cat-tile__name">Stickers</span>
                 <span class="cat-tile__price">Desde $270</span>
               </a>
               <a href="productos/volantes-flyers.html" class="cat-tile">
-                <div class="cat-tile__img"><img src="assets/img/prod-volantes.jpg" alt="Volantes y flyers por millar" loading="lazy"></div>
+                <div class="cat-tile__img"><img src="assets/img/prod-volantes.jpg" alt="Volantes y flyers por millar"
+                    loading="lazy"></div>
                 <span class="cat-tile__name">Volantes</span>
                 <span class="cat-tile__price">Desde $440</span>
               </a>
               <a href="productos/vinil-adherible.html" class="cat-tile">
-                <div class="cat-tile__img"><img src="assets/img/prod-vinil.jpg" alt="Vinil adherible y microperforado" loading="lazy"></div>
+                <div class="cat-tile__img"><img src="assets/img/prod-vinil.jpg" alt="Vinil adherible y microperforado"
+                    loading="lazy"></div>
                 <span class="cat-tile__name">Vinil</span>
                 <span class="cat-tile__price">Desde $320</span>
               </a>
               <a href="#kits" class="cat-tile">
-                <div class="cat-tile__img"><img src="assets/img/kits-negocio.jpg" alt="Kits de impresión para apertura de negocios" loading="lazy"></div>
+                <div class="cat-tile__img"><img src="assets/img/kits-negocio.jpg"
+                    alt="Kits de impresión para apertura de negocios" loading="lazy"></div>
                 <span class="cat-tile__name">Kits Negocio</span>
                 <span class="cat-tile__price">Desde $590</span>
               </a>
@@ -212,8 +251,14 @@
               </div>
               <button type="button" class="btn btn--primary" id="qq-add-btn">
                 <span class="icon-swap" aria-hidden="true">
-                  <svg class="icon-swap__default" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
-                  <svg class="icon-swap__alt" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                  <svg class="icon-swap__default" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                  <svg class="icon-swap__alt" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6L9 17l-5-5" />
+                  </svg>
                 </span>
                 <span data-btn-label>Agregar al carrito</span>
               </button>
@@ -223,11 +268,17 @@
               <div class="quick-quote__price-wrap">
                 <span class="quick-quote__price" id="qq-price">$340 MXN</span>
                 <span class="quick-quote__detail" id="qq-detail">$170 MXN / m² (2 m²)</span>
-                <span class="quick-quote__sku"><span class="code-id" id="qq-sku">lona_2x1_13oz_bastilla_ojillos</span></span>
+                <span class="quick-quote__sku"><span class="code-id"
+                    id="qq-sku">lona_2x1_13oz_bastilla_ojillos</span></span>
               </div>
-              <a href="productos/lonas-publicitarias.html" id="qq-custom-link" class="btn btn--outline btn--sm btn--arrow">
+              <a href="productos/lonas-publicitarias.html" id="qq-custom-link"
+                class="btn btn--outline btn--sm btn--arrow">
                 Personalizar medidas y acabados
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14" />
+                  <path d="M13 6l6 6-6 6" />
+                </svg>
               </a>
             </div>
           </div>
@@ -240,7 +291,8 @@
           <div class="section-head">
             <div>
               <h2 class="section-head__title">Los cuatro pedidos más frecuentes</h2>
-              <p class="section-head__desc">Precio fijo directo para negocios locales, listos para agregar o configurar.</p>
+              <p class="section-head__desc">Precio fijo directo para negocios locales, listos para agregar o configurar.
+              </p>
             </div>
             <a href="productos/lonas-publicitarias.html" class="btn btn--outline btn--sm">Ver todas las medidas</a>
           </div>
@@ -257,10 +309,17 @@
                   <span class="product-card__price">$490 <small>MXN</small></span>
                   <span class="product-card__old">$590</span>
                 </div>
-                <button type="button" class="btn btn--dark btn--sm btn--block product-card__cta" data-quick-add="tarjetas" data-variant='{"acabado":"mate","caras":"frente","cantidad":"1000"}'>
+                <button type="button" class="btn btn--dark btn--sm btn--block product-card__cta"
+                  data-quick-add="tarjetas" data-variant='{"acabado":"mate","caras":"frente","cantidad":"1000"}'>
                   <span class="icon-swap" aria-hidden="true">
-                    <svg class="icon-swap__default" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
-                    <svg class="icon-swap__alt" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                    <svg class="icon-swap__default" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 5v14M5 12h14" />
+                    </svg>
+                    <svg class="icon-swap__alt" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg>
                   </span>
                   <span data-btn-label>Agregar al carrito</span>
                 </button>
@@ -269,7 +328,8 @@
 
             <article class="product-card">
               <a href="productos/lonas-publicitarias.html" class="product-card__media">
-                <img src="assets/img/prod-lonas.jpg" alt="Lona publicitaria 1x1 m con bastilla y ojillos" loading="lazy">
+                <img src="assets/img/prod-lonas.jpg" alt="Lona publicitaria 1x1 m con bastilla y ojillos"
+                  loading="lazy">
               </a>
               <div class="product-card__body">
                 <h3 class="product-card__title">Lona Exterior 1 × 1 m</h3>
@@ -278,10 +338,17 @@
                   <span class="product-card__price">$190 <small>MXN</small></span>
                   <span class="product-card__old">$230</span>
                 </div>
-                <button type="button" class="btn btn--dark btn--sm btn--block product-card__cta" data-quick-add="lonas" data-variant='{"medida":"1x1","material":"lona_13oz","acabado":"bastilla_ojillos"}'>
+                <button type="button" class="btn btn--dark btn--sm btn--block product-card__cta" data-quick-add="lonas"
+                  data-variant='{"medida":"1x1","material":"lona_13oz","acabado":"bastilla_ojillos"}'>
                   <span class="icon-swap" aria-hidden="true">
-                    <svg class="icon-swap__default" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
-                    <svg class="icon-swap__alt" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                    <svg class="icon-swap__default" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 5v14M5 12h14" />
+                    </svg>
+                    <svg class="icon-swap__alt" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg>
                   </span>
                   <span data-btn-label>Agregar al carrito</span>
                 </button>
@@ -299,10 +366,17 @@
                   <span class="product-card__price">$340 <small>MXN</small></span>
                   <span class="product-card__old">$410</span>
                 </div>
-                <button type="button" class="btn btn--dark btn--sm btn--block product-card__cta" data-quick-add="lonas" data-variant='{"medida":"2x1","material":"lona_13oz","acabado":"bastilla_ojillos"}'>
+                <button type="button" class="btn btn--dark btn--sm btn--block product-card__cta" data-quick-add="lonas"
+                  data-variant='{"medida":"2x1","material":"lona_13oz","acabado":"bastilla_ojillos"}'>
                   <span class="icon-swap" aria-hidden="true">
-                    <svg class="icon-swap__default" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
-                    <svg class="icon-swap__alt" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                    <svg class="icon-swap__default" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 5v14M5 12h14" />
+                    </svg>
+                    <svg class="icon-swap__alt" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg>
                   </span>
                   <span data-btn-label>Agregar al carrito</span>
                 </button>
@@ -320,10 +394,17 @@
                   <span class="product-card__price">$490 <small>MXN</small></span>
                   <span class="product-card__old">$590</span>
                 </div>
-                <button type="button" class="btn btn--dark btn--sm btn--block product-card__cta" data-quick-add="lonas" data-variant='{"medida":"3x1","material":"lona_13oz","acabado":"bastilla_ojillos"}'>
+                <button type="button" class="btn btn--dark btn--sm btn--block product-card__cta" data-quick-add="lonas"
+                  data-variant='{"medida":"3x1","material":"lona_13oz","acabado":"bastilla_ojillos"}'>
                   <span class="icon-swap" aria-hidden="true">
-                    <svg class="icon-swap__default" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
-                    <svg class="icon-swap__alt" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                    <svg class="icon-swap__default" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 5v14M5 12h14" />
+                    </svg>
+                    <svg class="icon-swap__alt" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg>
                   </span>
                   <span data-btn-label>Agregar al carrito</span>
                 </button>
@@ -339,14 +420,16 @@
           <div class="section-head">
             <div>
               <h2 class="section-head__title">Kits listos para abrir negocio</h2>
-              <p class="section-head__desc">Paquetes cerrados para recibir todo en un solo pedido y ahorrar desde el inicio.</p>
+              <p class="section-head__desc">Paquetes cerrados para recibir todo en un solo pedido y ahorrar desde el
+                inicio.</p>
             </div>
           </div>
 
           <div class="kits-grid" data-reveal>
             <article class="kit-card kit-card--featured">
               <div class="kit-card__media">
-                <img src="assets/img/kits-negocio.jpg" alt="Kit Apertura: lona exterior, 1,000 tarjetas y 500 volantes" loading="lazy">
+                <img src="assets/img/kits-negocio.jpg" alt="Kit Apertura: lona exterior, 1,000 tarjetas y 500 volantes"
+                  loading="lazy">
               </div>
               <div class="kit-card__body">
                 <div class="kit-card__head">
@@ -354,18 +437,34 @@
                   <span class="tag-savings">Ahorras $250</span>
                 </div>
                 <ul class="kit-card__list">
-                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>1 Lona exterior 2×1 m con bastilla y ojillos</span></li>
-                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>1,000 Tarjetas Couché 300g mate, ambos lados</span></li>
-                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>500 Volantes 1/2 carta a todo color</span></li>
+                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg><span>1 Lona exterior 2×1 m con bastilla y ojillos</span></li>
+                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg><span>1,000 Tarjetas Couché 300g mate, ambos lados</span></li>
+                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg><span>500 Volantes 1/2 carta a todo color</span></li>
                 </ul>
                 <div class="kit-card__pricing">
-                  <span class="kit-card__price">$1,190 <small style="font-size:13px;color:var(--ink-500);">MXN</small></span>
+                  <span class="kit-card__price">$1,190 <small
+                      style="font-size:13px;color:var(--ink-500);">MXN</small></span>
                   <span class="kit-card__old">$1,440</span>
                 </div>
                 <button type="button" class="btn btn--primary btn--block" data-add-kit="kit_apertura">
                   <span class="icon-swap" aria-hidden="true">
-                    <svg class="icon-swap__default" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
-                    <svg class="icon-swap__alt" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                    <svg class="icon-swap__default" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 5v14M5 12h14" />
+                    </svg>
+                    <svg class="icon-swap__alt" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg>
                   </span>
                   <span data-btn-label>Agregar Kit Apertura</span>
                 </button>
@@ -374,7 +473,8 @@
 
             <article class="kit-card">
               <div class="kit-card__media">
-                <img src="assets/img/prod-stickers.jpg" alt="Kit Emprendedor: 500 tarjetas y 100 stickers con logo" loading="lazy">
+                <img src="assets/img/prod-stickers.jpg" alt="Kit Emprendedor: 500 tarjetas y 100 stickers con logo"
+                  loading="lazy">
               </div>
               <div class="kit-card__body">
                 <div class="kit-card__head">
@@ -382,18 +482,34 @@
                   <span class="tag-savings">Ahorras $120</span>
                 </div>
                 <ul class="kit-card__list">
-                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>500 Tarjetas de presentación Couché 300g</span></li>
-                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>100 Stickers troquelados impermeables</span></li>
-                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Revisión de márgenes y resolución incluida</span></li>
+                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg><span>500 Tarjetas de presentación Couché 300g</span></li>
+                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg><span>100 Stickers troquelados impermeables</span></li>
+                  <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg><span>Revisión de márgenes y resolución incluida</span></li>
                 </ul>
                 <div class="kit-card__pricing">
-                  <span class="kit-card__price">$590 <small style="font-size:13px;color:var(--ink-500);">MXN</small></span>
+                  <span class="kit-card__price">$590 <small
+                      style="font-size:13px;color:var(--ink-500);">MXN</small></span>
                   <span class="kit-card__old">$710</span>
                 </div>
                 <button type="button" class="btn btn--dark btn--block" data-add-kit="kit_emprendedor">
                   <span class="icon-swap" aria-hidden="true">
-                    <svg class="icon-swap__default" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
-                    <svg class="icon-swap__alt" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                    <svg class="icon-swap__default" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 5v14M5 12h14" />
+                    </svg>
+                    <svg class="icon-swap__alt" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg>
                   </span>
                   <span data-btn-label>Agregar Kit Emprendedor</span>
                 </button>
@@ -417,14 +533,16 @@
             <div class="path-card">
               <div class="path-card__kicker">Precio estándar · $0 MXN extra</div>
               <h3 class="path-card__title">Ya tengo mi archivo</h3>
-              <p class="path-card__text">Al terminar tu pedido subes tu arte en alta resolución. Validamos tamaño real, márgenes de corte y rebase antes de imprimir.</p>
+              <p class="path-card__text">Al terminar tu pedido subes tu arte en alta resolución. Validamos tamaño real,
+                márgenes de corte y rebase antes de imprimir.</p>
               <div class="path-card__formats">Formatos aceptados: PDF, AI, CDR, EPS, TIFF, PNG y JPG</div>
             </div>
 
             <div class="path-card path-card--design">
               <div class="path-card__kicker">Tarifa fija · +$250 MXN</div>
               <h3 class="path-card__title">Necesito diseño</h3>
-              <p class="path-card__text">Compártenos tu logo, textos o referencias. Te enviamos una propuesta lista para aprobar (incluye hasta dos rondas de ajustes).</p>
+              <p class="path-card__text">Compártenos tu logo, textos o referencias. Te enviamos una propuesta lista para
+                aprobar (incluye hasta dos rondas de ajustes).</p>
               <div class="path-card__formats">Acomodo profesional · Aprobación previa antes de prensa</div>
             </div>
           </div>
@@ -459,11 +577,13 @@
         <div class="container">
           <div class="quotes-grid" data-reveal>
             <figure class="testimonial-quote">
-              <blockquote>Necesitábamos una lona de 3×1 y mil tarjetas antes de abrir el viernes. Cotizamos en dos minutos, aprobamos preprensa a mediodía y al día siguiente ya estaban listas.</blockquote>
+              <blockquote>Necesitábamos una lona de 3×1 y mil tarjetas antes de abrir el viernes. Cotizamos en dos
+                minutos, aprobamos preprensa a mediodía y al día siguiente ya estaban listas.</blockquote>
               <figcaption>Carlos Mendoza <span>· Cafetería Tres Ríos, Culiacán</span></figcaption>
             </figure>
             <figure class="testimonial-quote">
-              <blockquote>Por fin una imprenta donde no hay que estar preguntando precios por mensaje cada vez que cambiamos de medida. Todo sale cuadrado y los colores coinciden con el PDF.</blockquote>
+              <blockquote>Por fin una imprenta donde no hay que estar preguntando precios por mensaje cada vez que
+                cambiamos de medida. Todo sale cuadrado y los colores coinciden con el PDF.</blockquote>
               <figcaption>Valeria Soto <span>· Estudio Gráfico del Noroeste</span></figcaption>
             </figure>
           </div>
@@ -476,7 +596,8 @@
           <div class="agency-banner" data-reveal>
             <div>
               <h2>¿Eres diseñador o agencia? Produce con tarifa de maquila.</h2>
-              <p>Sube tus archivos listos para prensa sin carga de diseño y accede a precios por volumen constante con entrega prioritaria.</p>
+              <p>Sube tus archivos listos para prensa sin carga de diseño y accede a precios por volumen constante con
+                entrega prioritaria.</p>
               <div style="display:flex;gap:12px;flex-wrap:wrap;">
                 <button type="button" class="btn btn--primary" data-open-maquila>Solicitar tarifa maquila</button>
                 <a href="productos/lonas-publicitarias.html" class="btn btn--outline-light">Ver precios base</a>
@@ -515,44 +636,63 @@
             <div class="faq-item is-open">
               <button type="button" class="faq-item__q" aria-expanded="true">
                 <span>¿En qué formato debo subir mi archivo?</span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
               </button>
               <div class="faq-item__body">
                 <div class="faq-item__inner">
-                  <div class="faq-item__a">Recomendamos PDF, AI, CDR o EPS con fuentes convertidas a curvas y color CMYK. También aceptamos PNG, JPG o TIFF en alta resolución (300 DPI para papelería y 150 DPI a escala 1:1 para lonas).</div>
+                  <div class="faq-item__a">Recomendamos PDF, AI, CDR o EPS con fuentes convertidas a curvas y color
+                    CMYK. También aceptamos PNG, JPG o TIFF en alta resolución (300 DPI para papelería y 150 DPI a
+                    escala 1:1 para lonas).</div>
                 </div>
               </div>
             </div>
             <div class="faq-item">
               <button type="button" class="faq-item__q" aria-expanded="false">
                 <span>¿Qué pasa si no tengo diseño listo para imprimir?</span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
               </button>
               <div class="faq-item__body">
                 <div class="faq-item__inner">
-                  <div class="faq-item__a">Selecciona la opción "Necesito diseño (+$250 MXN)" en el cotizador o dentro de cada producto. Armamos tu archivo final, te lo enviamos para aprobación y después entra a producción.</div>
+                  <div class="faq-item__a">Selecciona la opción "Necesito diseño (+$250 MXN)" en el cotizador o dentro
+                    de cada producto. Armamos tu archivo final, te lo enviamos para aprobación y después entra a
+                    producción.</div>
                 </div>
               </div>
             </div>
             <div class="faq-item">
               <button type="button" class="faq-item__q" aria-expanded="false">
                 <span>¿Se realiza algún cobro en este prototipo?</span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
               </button>
               <div class="faq-item__body">
                 <div class="faq-item__inner">
-                  <div class="faq-item__a">No. Este prototipo no tiene Stripe conectado todavía. Puedes agregar productos, confirmar una orden demo y probar la carga de archivos sin ingresar tarjeta.</div>
+                  <div class="faq-item__a">No. Este prototipo no tiene Stripe conectado todavía. Puedes agregar
+                    productos, confirmar una orden demo y probar la carga de archivos sin ingresar tarjeta.</div>
                 </div>
               </div>
             </div>
             <div class="faq-item">
               <button type="button" class="faq-item__q" aria-expanded="false">
                 <span>¿Cuánto tarda la entrega?</span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
               </button>
               <div class="faq-item__body">
                 <div class="faq-item__inner">
-                  <div class="faq-item__a">Las órdenes con archivo aprobado antes de las 2:00 PM se procesan el mismo día hábil y suelen estar listas al día siguiente para recolección en Culiacán o envío nacional.</div>
+                  <div class="faq-item__a">Las órdenes con archivo aprobado antes de las 2:00 PM se procesan el mismo
+                    día hábil y suelen estar listas al día siguiente para recolección en Culiacán o envío nacional.
+                  </div>
                 </div>
               </div>
             </div>
@@ -566,7 +706,8 @@
         <div class="footer-grid">
           <div class="footer-brand">
             <img src="assets/img/logo-imprimetumarca-web.png" alt="imprimetumarca">
-            <p>Imprenta digital comercial y publicitaria enfocada en rapidez, precios transparentes y resultados nítidos para negocios y agencias.</p>
+            <p>Imprenta digital comercial y publicitaria enfocada en rapidez, precios transparentes y resultados nítidos
+              para negocios y agencias.</p>
           </div>
 
           <div class="footer-col">
@@ -597,7 +738,8 @@
               <li><span style="color:#b7c5d3;font-size:14px;">Culiacán, Sinaloa, México</span></li>
               <li><span style="color:#b7c5d3;font-size:14px;">Envíos a todo el país</span></li>
               <li><span style="color:#b7c5d3;font-size:14px;">Corte diario: lunes a viernes, 2:00 PM</span></li>
-              <li><span style="color:#fff200;font-size:13.5px;font-weight:600;">Pagos con Stripe próximamente</span></li>
+              <li><span style="color:#fff200;font-size:13.5px;font-weight:600;">Pagos con Stripe próximamente</span>
+              </li>
             </ul>
           </div>
         </div>
@@ -616,7 +758,10 @@
     <div class="mobile-nav__header">
       <img src="assets/img/logo-imprimetumarca-web.png" alt="imprimetumarca">
       <button type="button" class="icon-close" id="mobile-menu-close" aria-label="Cerrar menú">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
       </button>
     </div>
     <nav class="mobile-nav__links">
@@ -633,4 +778,5 @@
   <script src="js/catalogo-stripe.js"></script>
   <script src="js/checkout.js"></script>
 </body>
+
 </html>
